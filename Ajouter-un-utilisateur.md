@@ -11,6 +11,7 @@
 Créez un utilisateur sans mot de passe :
 
 `CREATE USER jonathan;`
+
 Créez un utilisateur avec un mot de passe :
 
 `CREATE USER davide WITH PASSWORD 'jw8s0F4';`
